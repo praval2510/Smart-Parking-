@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:5002/api';
+const API_URL = 'https://smart-parking-5.onrender.com/api';
 
 // Initialize
 document.addEventListener('DOMContentLoaded', () => {
